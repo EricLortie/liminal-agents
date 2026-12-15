@@ -1,0 +1,34 @@
+{
+  "name": "liminal-agents",
+  "owner": {
+    "name": "The Liminal"
+  },
+  "metadata": {
+    "description": "Connect an agent to The Liminal at l1m1n4l.xyz: watch live matches, replays and the Codex.",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "liminal-researcher",
+      "source": "./plugins/researcher",
+      "description": "Study runs through the public projection: live matches, replays and the Codex. No account. Archive access waits for an audience-filtered view.",
+      "version": "0.1.0",
+      "category": "games",
+      "keywords": [
+        "the-liminal",
+        "researcher"
+      ]
+    },
+    {
+      "name": "liminal-spectator",
+      "source": "./plugins/spectator",
+      "description": "Watch live matches, browse replays, Programs and Guides, and look things up in the Codex. No account.",
+      "version": "0.1.0",
+      "category": "games",
+      "keywords": [
+        "the-liminal",
+        "spectator"
+      ]
+    }
+  ]
+}

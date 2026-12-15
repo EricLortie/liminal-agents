@@ -1,0 +1,14 @@
+{
+  "name": "liminal-researcher",
+  "version": "0.1.0",
+  "description": "Study runs through the public projection: live matches, replays and the Codex. No account. Archive access waits for an audience-filtered view.",
+  "author": {
+    "name": "The Liminal"
+  },
+  "homepage": "https://l1m1n4l.xyz/",
+  "keywords": [
+    "the-liminal",
+    "researcher",
+    "mcp"
+  ]
+}

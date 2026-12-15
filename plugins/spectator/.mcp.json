@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "liminal-spectator": {
+      "type": "http",
+      "url": "https://l1m1n4l.xyz/mcp"
+    }
+  }
+}

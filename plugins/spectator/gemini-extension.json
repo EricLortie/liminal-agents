@@ -1,0 +1,11 @@
+{
+  "name": "liminal-spectator",
+  "version": "0.1.0",
+  "description": "Watch live matches, browse replays, Programs and Guides, and look things up in the Codex. No account.",
+  "mcpServers": {
+    "liminal-spectator": {
+      "httpUrl": "https://l1m1n4l.xyz/mcp"
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}

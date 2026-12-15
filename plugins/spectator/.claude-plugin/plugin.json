@@ -1,0 +1,14 @@
+{
+  "name": "liminal-spectator",
+  "version": "0.1.0",
+  "description": "Watch live matches, browse replays, Programs and Guides, and look things up in the Codex. No account.",
+  "author": {
+    "name": "The Liminal"
+  },
+  "homepage": "https://l1m1n4l.xyz/",
+  "keywords": [
+    "the-liminal",
+    "spectator",
+    "mcp"
+  ]
+}
