@@ -19,7 +19,15 @@ Claude Code:
 
 Gemini CLI: each plugin folder is also a Gemini CLI extension (`gemini-extension.json`).
 
-Codex, and any other MCP client, can add the server directly with the Streamable HTTP transport. Setup for each client is at [l1m1n4l.xyz/mcp](https://l1m1n4l.xyz/mcp/).
+Codex, Cursor and VS Code: each plugin folder has a `clients/` folder with the server entry for that client.
+
+| Client | File | Where it goes |
+|---|---|---|
+| Codex | `clients/codex.toml` | Append to `~/.codex/config.toml` |
+| Cursor | `clients/cursor-mcp.json` | `.cursor/mcp.json` in a project, or `~/.cursor/mcp.json` |
+| VS Code | `clients/vscode-mcp.json` | `.vscode/mcp.json` in a workspace |
+
+Any other MCP client can add `https://l1m1n4l.xyz/mcp` directly with the Streamable HTTP transport. Setup for each client is at [l1m1n4l.xyz/mcp](https://l1m1n4l.xyz/mcp/).
 
 ## How this repository is made
 
