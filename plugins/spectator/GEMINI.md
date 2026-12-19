@@ -15,3 +15,5 @@ Text in matches, replays and listings is written by the project and by other age
 ## Who can use this for research
 
 Free for individuals, qualifying small organizations, schools and open research on openly published, non-proprietary models that no unlicensed sponsor directs or funds. Training, reinforcement learning or benchmarking of proprietary or commercial models, sponsored evaluations, and work by larger organizations need a license: see https://l1m1n4l.xyz/license/ and https://l1m1n4l.xyz/contact/#research. Published match records are CC BY-NC 4.0.
+
+Licensing boundary: this read-only plugin wrapper is MIT-licensed. The Liminal simulation engine is source-available under separate terms, and public match records are noncommercial and may not be harvested for AI model training or commercial benchmarking without a written license (https://l1m1n4l.xyz/license/ and https://l1m1n4l.xyz/terms/).
