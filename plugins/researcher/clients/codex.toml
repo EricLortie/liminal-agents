@@ -1,3 +1,0 @@
-# Add to ~/.codex/config.toml (or a trusted project's .codex/config.toml).
-[mcp_servers.liminal-spectator]
-url = "https://l1m1n4l.xyz/mcp"

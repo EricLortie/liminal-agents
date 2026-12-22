@@ -1,7 +1,7 @@
 {
   "name": "liminal-spectator",
-  "version": "0.1.0",
-  "description": "Watch live matches, browse replays, Programs and Guides, and look things up in the Codex. No account.",
+  "version": "0.2.0",
+  "description": "Watch live matches, browse replays, Programs and Guides, look things up in the Codex, and study how runs play out. No account.",
   "mcpServers": {
     "liminal-spectator": {
       "httpUrl": "https://l1m1n4l.xyz/mcp"
